@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safa Laundry</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f4f8fb;color:#243044;line-height:1.6}
+header{background:#087e8b;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{font-size:24px;font-weight:bold}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{padding:65px 7%;background:linear-gradient(120deg,#d9f4f3,#edf8ff);display:grid;grid-template-columns:1.3fr 1fr;gap:25px;align-items:center}
+h1{font-size:clamp(32px,5vw,52px);color:#075c68;line-height:1.15}.hero p{max-width:600px}
+.btn{display:inline-block;background:#f4a261;color:#17212d;padding:12px 20px;border:0;border-radius:8px;text-decoration:none;font-weight:bold;cursor:pointer}
+.hero-card,.card,.order{background:white;border-radius:15px;padding:25px;box-shadow:0 5px 22px #19334d12}
+.hero-card{text-align:center;font-size:18px}.bigicon{font-size:70px}
+section{padding:50px 7%}.title{text-align:center;color:#075c68;font-size:30px;margin:0 0 25px}
+.about{max-width:850px;margin:auto;text-align:center}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card h3{color:#087e8b}.icon{font-size:38px}.price{font-weight:bold;color:#d47732}
+.order{max-width:760px;margin:auto}form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:11px;border:1px solid #cbd5df;border-radius:8px}label{font-weight:bold}
+#ringkasan{background:#eaf7f7;padding:12px;border-radius:8px;color:#075c68;font-weight:bold}
+.note{font-size:13px;color:#596579}.contact{background:#e8f5f6;text-align:center}footer{background:#075c68;color:white;text-align:center;padding:20px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.cards{grid-template-columns:1fr}form{grid-template-columns:1fr}.full{grid-column:auto}header{justify-content:center}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">🫧 Safa Laundry</div>
+  <nav>
+    <a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="#pesan">Pemesanan</a><a href="#kontak">Kontak</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="beranda">
+  <div>
+    <h1>Pakaian Bersih, Wangi, dan Rapi</h1>
+    <p>Safa Laundry membantu kebutuhan perawatan pakaian Anda. Lihat pilihan layanan dan isi formulir untuk menyampaikan pesanan laundry.</p>
+    <a class="btn" href="#pesan">Pesan Laundry</a>
+  </div>
+  <div class="hero-card"><div class="bigicon">👕 🫧</div><h2>Laundry lebih praktis</h2><p>Informasi layanan dan pemesanan dalam satu halaman.</p></div>
+</section>
+<section id="tentang">
+  <h2 class="title">Tentang Safa Laundry</h2>
+  <div class="about">
+    <p>Safa Laundry merupakan usaha jasa laundry yang berdiri sejak tahun 2015 dan berlokasi di Desa Ngepost, Kecamatan Paron, Kabupaten Ngawi, Jawa Timur.</p>
+    <p>Jam operasional: 08.00–21.00 WIB. Safa Laundry memiliki 3 orang pegawai.</p>
+  </div>
+</section>
+<section id="layanan">
+  <h2 class="title">Layanan Kami</h2>
+  <div class="cards">
+    <article class="card"><div class="icon">🧺</div><h3>Cuci Kering</h3><p>Layanan pencucian dan pengeringan pakaian.</p><p class="price">Harga: hubungi laundry</p></article>
+    <article class="card"><div class="icon">👔</div><h3>Cuci Setrika</h3><p>Pakaian dicuci, dikeringkan, lalu disetrika.</p><p class="price">Harga: hubungi laundry</p></article>
+    <article class="card"><div class="icon">✨</div><h3>Setrika Saja</h3><p>Layanan penyetrikaan pakaian pelanggan.</p><p class="price">Harga: hubungi laundry</p></article>
+  </div>
+  <p class="note" style="text-align:center;margin-top:16px">Waktu pengerjaan biasanya sekitar 2–3 hari, bergantung pada jumlah cucian. Harga dikonfirmasi langsung oleh pemilik.</p>
+</section>
+<section id="pesan">
+  <h2 class="title">Formulir Pemesanan</h2>
+  <div class="order">
+    <form id="orderForm">
+      <div class="field"><label for="nama">Nama pelanggan</label><input id="nama" required placeholder="Masukkan nama"></div>
+      <div class="field"><label for="telepon">Nomor WhatsApp</label><input id="telepon" type="tel" required placeholder="08xxxxxxxxxx"></div>
+      <div class="field"><label for="jenisLayanan">Jenis layanan</label><select id="jenisLayanan" required><option value="">Pilih layanan</option><option>Cuci Kering</option><option>Cuci Setrika</option><option>Setrika Saja</option></select></div>
+      <div class="field"><label for="berat">Berat pakaian (kg)</label><input id="berat" type="number" min="0.1" step="0.1" required placeholder="Contoh: 5"></div>
+      <div class="field full"><label for="catatan">Catatan tambahan</label><textarea id="catatan" rows="3" placeholder="Catatan (opsional)"></textarea></div>
+      <div class="field full"><div id="ringkasan">Silakan pilih layanan dan masukkan berat pakaian.</div><p class="note">Ini masih simulasi. Data belum disimpan ke database dan belum dikirim ke admin.</p></div>
+      <div class="field full"><button class="btn" type="submit">Kirim Pesanan (Simulasi)</button></div>
+    </form>
+  </div>
+</section>
+<section class="contact" id="kontak">
+  <h2 class="title">Informasi Kontak</h2>
+  <p><strong>Safa Laundry</strong></p>
+  <p>Desa Ngepost, Kecamatan Paron, Kabupaten Ngawi, Jawa Timur</p>
+  <p>Jam operasional: 08.00–21.00 WIB</p>
+  <p>Untuk informasi harga dan pemesanan, hubungi pihak Safa Laundry secara langsung.</p>
+</section>
+</main>
+<footer><p>&copy; 2026 Safa Laundry. Website informasi dan simulasi pemesanan.</p></footer>
+<script>
+const berat=document.getElementById('berat');
+const layanan=document.getElementById('jenisLayanan');
+const ringkasan=document.getElementById('ringkasan');
+function updateRingkasan(){
+  if(Number(berat.value)>0 && layanan.value){
+    ringkasan.textContent=`Pilihan Anda: ${layanan.value}, berat ${berat.value} kg. Harga akan dikonfirmasi pihak Safa Laundry.`;
+  }else{
+    ringkasan.textContent='Silakan pilih layanan dan masukkan berat pakaian.';
+  }
+}
+berat.addEventListener('input',updateRingkasan);
+layanan.addEventListener('change',updateRingkasan);
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!this.checkValidity()){this.reportValidity();return;}
+  alert('Terima kasih, '+document.getElementById('nama').value+'. Ini hanya simulasi; pesanan belum dikirim atau disimpan.');
+  this.reset();updateRingkasan();
+});
+</script>
+</body>
+</html>
